@@ -1,0 +1,1 @@
+let gold=0;function mine(){gold++;document.getElementById("gold").innerHTML=gold;}
